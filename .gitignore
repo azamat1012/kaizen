@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Backups
+index.html.backup-*
+*.bak
+*.tmp
+
+# Temporary image processing
+frames-cut/
+frames-cut-old-*/
+frames-transparent-test/
+
+# Editor
+.vscode/
+.idea/
